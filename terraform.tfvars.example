@@ -1,0 +1,5 @@
+location          = "East US"
+database_location = "Canada Central"
+prefix            = "n01682844"
+admin_username    = "azureuser"
+admin_password    = "REPLACE_WITH_YOUR_PASSWORD"
